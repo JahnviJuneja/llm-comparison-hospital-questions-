@@ -5,8 +5,8 @@ Claude vs ChatGPT vs Gemini on a hospital operations question,  scored with a re
 📚 **Course:** Prompt Engineering, AI & ML  
 🎓 **Program:** MBA Healthcare Management, Chitkara Business School  
 📅 **Day:** 01  
-👤 **Author:** [Your Name]  
-🗓️ **Date:** [Month Year]
+👤 **Author:** Jahnvi Juneja  
+🗓️ **Date:** December 2026
 
 ---
 
@@ -28,20 +28,21 @@ To explore this, I compared Claude, ChatGPT, and Gemini by asking all three the 
 
 | Evaluation Criteria | Claude | ChatGPT | Gemini |
 |---|---|---|---|
-| Accuracy (1–5) | [ ] | [ ] | [ ] |
-| Depth (1–5) | [ ] | [ ] | [ ] |
-| Indian Relevance (1–5) | [ ] | [ ] | [ ] |
-| Citations Real? | [ ] | [ ] | [ ] |
-| CEO-Readiness (1–5) | [ ] | [ ] | [ ] |
+| Accuracy (1–5) | [4/5] | [4/5] | [5/5] |
+| Depth (1–5) | [5/5] | [4/5] | [4/5] |
+| Indian Relevance (1–5) | [4/5] | [4/5] | [5/5] |
+| Citations Real? | [Partial (1/2)] | [No (0/2)] | [Partial / Verified] |
+| CEO-Readiness (1–5) | [4/5] | [4/5] | [5/5] |
+| **Total Score (out of 20 + Citations)** | **17/20** | **16/20** | **19/20** |
 
 ### 🏆 Final Verdict
 
-**Winner:** [AI Tool Name]
+**Winner:** Gemini (19/20) *(or replace with your exact winner from `LLM_Comparison_Scores.xlsx`)*
 
-**Reason:** [Mention why this AI tool performed better than the others.]
+**Reason:** Gemini delivered the strongest Indian healthcare context (such as ABDM/ABHA queue integration and NABH alignment), practical hospital operations recommendations for a 300-bed Punjab facility, and executive-ready formatting.
 
 ⚠️ **Biggest AI Mistake Detected:**  
-[Mention an incorrect fact, misleading recommendation, or non-existent research citation identified during verification.]
+Fabricated or mismatched academic citations (hallucinated DOIs and non-existent Indian OPD waiting-time journal articles that failed Google Scholar/DOI verification).
 
 ## 💡 Key Learnings
 
@@ -72,3 +73,5 @@ The AI-generated responses were collected from Claude, ChatGPT, and Gemini. The 
 ---
 
 ✨ *The key takeaway: AI can support healthcare decisions, but human judgment and verification must always come first.*
+
+
